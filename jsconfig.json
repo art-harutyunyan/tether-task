@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "types": ["jest", "node"], "checkJs": false },
+  "include": ["**/*.js"]
+}
